@@ -1,0 +1,10 @@
+[project]
+name = "promptlint-cli"
+version = "0.1.0"
+description = "Structural linter for prompt markdown files."
+authors = [{ name = "ilehilder" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+promptlint = "promptlint.cli:main"
