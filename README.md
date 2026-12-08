@@ -19,6 +19,7 @@ reports findings with line numbers.
 - Token counts use a character/4 estimate, not a real tokenizer.
 - Titles compare case-insensitively with collapsed whitespace.
 - Directories are scanned for `*.md`, sorted by path.
+- Missing paths abort the run with exit code `2`.
 
 ## Usage
 
